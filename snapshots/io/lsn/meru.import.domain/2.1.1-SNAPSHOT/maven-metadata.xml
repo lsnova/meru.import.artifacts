@@ -3,21 +3,21 @@
   <groupId>io.lsn</groupId>
   <artifactId>meru.import.domain</artifactId>
   <versioning>
-    <lastUpdated>20261210092118</lastUpdated>
+    <lastUpdated>20261211095445</lastUpdated>
     <snapshot>
-      <timestamp>20261210.092118</timestamp>
-      <buildNumber>1</buildNumber>
+      <timestamp>20261211.095445</timestamp>
+      <buildNumber>2</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>2.1.1-20261210.092118-1</value>
-        <updated>20261210092118</updated>
+        <value>2.1.1-20261211.095445-2</value>
+        <updated>20261211095445</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>2.1.1-20261210.092118-1</value>
-        <updated>20261210092118</updated>
+        <value>2.1.1-20261211.095445-2</value>
+        <updated>20261211095445</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
